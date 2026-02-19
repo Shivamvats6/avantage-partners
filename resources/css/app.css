@@ -1,0 +1,255 @@
+/* ===============================
+   GOOGLE FONT IMPORTS
+================================ */
+
+/* Montserrat - Headings */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+/* Inter - Body Content */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+
+
+/* ===============================
+   TAILWIND IMPORT
+================================ */
+
+@import 'tailwindcss';
+
+
+
+/* ===============================
+   SOURCE SCANNING (TAILWIND v4)
+================================ */
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+
+
+/* ===============================
+   THEME CONFIG
+================================ */
+
+@theme {
+
+    /* Default Website Font → Inter */
+
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system,
+                 BlinkMacSystemFont, 'Segoe UI', Roboto,
+                 'Helvetica Neue', Arial, sans-serif;
+
+
+    /* Heading Font → Montserrat */
+
+    --font-heading: 'Montserrat', sans-serif;
+
+}
+
+
+
+/* ===============================
+   GLOBAL TYPOGRAPHY SYSTEM
+================================ */
+
+
+/* Default website font */
+
+html, body {
+
+    font-family: var(--font-sans);
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    -webkit-font-smoothing: antialiased;
+
+    -moz-osx-font-smoothing: grayscale;
+
+}
+
+
+
+/* Headings → Montserrat */
+
+h1, h2, h3, h4, h5, h6 {
+
+    font-family: var(--font-heading);
+
+    letter-spacing: -0.015em;
+
+
+}
+
+
+
+/* Enterprise heading hierarchy */
+
+h1 {
+
+    font-size: 48px;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+}
+
+
+h2 {
+
+    font-size: 36px;
+
+    font-weight: 700;
+
+    line-height: 1.25;
+
+}
+
+
+h3 {
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
+}
+
+
+h4 {
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+}
+
+
+h5 {
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+}
+
+
+h6 {
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+}
+
+
+
+/* Paragraph → Inter */
+
+p {
+
+    font-family: var(--font-sans);
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 1.7;
+
+}
+
+
+
+/* Links */
+
+a {
+
+    font-family: var(--font-sans);
+
+    transition: all 0.3s ease;
+
+}
+
+
+
+/* Buttons */
+
+button {
+
+    font-family: var(--font-sans);
+
+    font-weight: 500;
+
+}
+
+
+
+/* Lists */
+
+li {
+
+    font-family: var(--font-sans);
+
+}
+
+
+
+/* Small text */
+
+small {
+
+    font-family: var(--font-sans);
+
+    font-size: 14px;
+
+}
+
+
+
+/* Strong text */
+
+strong {
+
+    font-weight: 600;
+
+}
+
+
+
+/* ===============================
+   RESPONSIVE TYPOGRAPHY
+================================ */
+
+@media (max-width: 992px) {
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+}
